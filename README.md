@@ -80,8 +80,3 @@ KeyAttack/
 
 This tool is built **strictly for educational purposes**. Only use it on your own machine with your own consent. Unauthorized use of keyloggers is illegal and unethical. The author takes no responsibility for misuse.
 
----
-
-## License
-
-See [LICENSE](LICENSE) for details.
